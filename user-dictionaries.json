@@ -1,0 +1,36 @@
+{
+   "INFO":"User Dictionaries file system hierarchy (RFC 8259 valid)",
+   "WARN":"Dictionary names (in 'list' variables must be unique. Otherwise only first same name Dictionary will be loaded into the system",
+   "stems":[
+      {
+         "type":"stems",
+         "rank":"00",
+         "list":[
+            "corpus.txt",
+            "linguist.txt",
+            "ačaryan.txt",
+            "ea.txt",
+            "yerevan.txt"
+         ]
+      }
+   ],
+   "immutables":[
+      {
+         "type":"immutables",
+         "rank":"00",
+         "list":[
+            "cyrillic.txt",
+            "latin.txt",
+            "ačaryan-abbr.txt",
+            "other.txt"
+         ]
+      }
+   ],
+   "names":[
+      {
+         "type":"names",
+         "rank":"00",
+         "list":["proper-names.txt"]
+      }
+   ]
+}

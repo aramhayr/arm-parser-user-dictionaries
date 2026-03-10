@@ -1,0 +1,10 @@
+աբրամ~{"structure":["աբրամ"],"tags":{"NAM":[]}}
+ադըղե~{"structure":["ադըղե"],"tags":{"NAM":[]}}
+ազատեկ~{"structure":["ազատեկ"],"tags":{"NAM":[]}}
+ազարեն~{"structure":["ազարեն"],"tags":{"NAM":[]}}
+ալաջա~{"structure":["ալաջա"],"tags":{"NAM":[]}}
+ալեչհոռն~{"structure":["ալեչհոռն"],"tags":{"NAM":[]}}
+ախլքալակ~{"structure":["ախլքալակ"],"tags":{"NAM":[]}}
+աղեքսանդրաց~{"structure":["աղեքսանդրաց"],"tags":{"NAM":[]}}
+արեվակ~{"structure" : ["արեվակ"], "tags" : {"NAM" : []}}
+աքրըյան~{"structure":["աքրըյան"],"tags":{"NAM":[]}}

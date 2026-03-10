@@ -1,0 +1,3 @@
+{"type":"stems", "rank":"01", "list":["corpus.txt","linguist.txt","ea.txt","ačaryan.txt","yerevan.txt"]}
+{"type":"immutables", "rank":"00", "list":["cyrillic.txt","latin.txt","other.txt","ačaryan-abbr.txt"]}
+{"type":"names", "rank":"01", "list":null}

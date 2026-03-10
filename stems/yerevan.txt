@@ -1,0 +1,262 @@
+աբսցես~{"structure" : ["աբսցես"], "tags":{"NOUN":[]}}
+աբօ~{"structure" : ["աբօ"], "tags" : {"NAM" : []}}
+ադվյոռկ~{"structure" : ["ադվյոռկ"], "tags" : {"STM.NOUN" : []}}
+ախմախ~{"structure" : ["ախմախ"], "tags" : {"NOML" : []}}
+ախուվախ~{"structure" : ["ախուվախ"], "tags" : {"NOUN" : []}}
+ակուշկ~{"structure" : ["ակուշկ"], "tags" : {"STM.NOUN" : []}}
+ամալիկ~{"structure" : ["ամալիկ"], "tags" : {"NAM" : []}}
+ամպուլա~{"structure" : ["ամպուլա"], "tags":{"NOUN":[]}}
+անդօ~{"structure" : ["անդօ"], "tags" : {"NAM" : []}}
+անտիսեպտիկա~{"structure" : ["անտիսեպտիկա"], "tags":{"NOUN":[]}}
+անտիտոքսին~{"structure" : ["անտիտոքսին"], "tags":{"NOUN":[]}}
+աշիկ~{"structure" : ["աշիկ"], "tags" : {"NAM" : []}}
+աշկ~{"structure" : ["աշկ"], "tags" : {"NOUN" : []}}
+ասպեկտ~{"structure" : ["ասպեկտ"], "tags" : {"NOUN" : []}}
+ավօ~{"structure" : ["ավօ"], "tags" : {"NAM" : []}}
+արմենչօ~{"structure" : ["արմենչօ"], "tags" : {"NAM" : []}}
+արմո~{"structure" : ["արմո"], "tags" : {"NAM" : []}}
+արմօ~{"structure" : ["արմօ"], "tags" : {"NAM" : []}}
+արշո~{"structure" : ["արշո"], "tags" : {"NAM" : []}}
+արշօ~{"structure" : ["արշօ"], "tags" : {"NAM" : []}}
+արսօ~{"structure" : ["արսօ"], "tags" : {"NAM" : []}}
+արտօ~{"structure" : ["արտօ"], "tags" : {"NAM" : []}}
+արօ~{"structure" : ["արօ"], "tags" : {"NAM" : []}}
+աֆիցեռ~{"structure" : ["աֆիցեռ"], "tags" : {"NOUN" : []}}
+աֆտո~{"structure" : ["աֆտո"], "tags" : {"NOUN" : []}}
+աֆտոմատ~{"structure" : ["աֆտոմատ"], "tags" : {"NOUN" : []}}
+բառադի~{"structure" : ["բառադի"], "tags" : {"NOUN" : []}}
+բինտ~{"structure" : ["բինտ"], "tags":{"NOUN":[]}}
+բիոլոգ~{"structure" : ["բիոլոգ"], "tags" : {"NOML" : []}}
+բիոսֆերա~{"structure" : ["բիոսֆերա"], "tags" : {"NOUN" : []}}
+բիտքոին~{"structure" : ["բիտքոին"], "tags" : {"NOUN" : []}}
+բիտքոյն~{"structure" : ["բիտքոյն"], "tags" : {"NOUN" : []}}
+բոզբաշ~{"structure" : ["բոզբաշ"], "tags" : {"NOUN" : []}}
+բոլտ~{"structure" : ["բոլտ"], "tags" : {"NOUN" : []}}
+բորշ~{"structure" : ["բորշ"], "tags" : {"NOUN" : []}}
+բուլյոն~{"structure" : ["բուլյոն"], "tags" : {"NOUN" : []}}
+բուղլամա~{"structure" : ["բուղլամա"], "tags" : {"NOUN" : []}}
+գագօ~{"structure" : ["գագօ"], "tags" : {"NAM" : []}}
+գայկ~{"structure" : ["գայկ"], "tags" : {"STM.NOUN" : []}}
+գայկա~{"structure" : ["գայկա"], "tags" : {"NOUN" : []}}
+գարսօ~{"structure" : ["գարսօ"], "tags" : {"NAM" : []}}
+գափօ~{"structure" : ["գափօ"], "tags" : {"NAM" : []}}
+գեոսֆերա~{"structure" : ["գեոսֆերա"], "tags" : {"NOUN" : []}}
+գիդեմ~{"structure" : ["գիդեմ"], "tags" : {"NOML" : []}}
+գյադ~{"structure" : ["գյադ"], "tags" : {"NOML" : []}}
+գուգօ~{"structure" : ["գուգօ"], "tags" : {"NAM" : []}}
+գրելկա~{"structure" : ["գրելկա"], "tags":{"NOUN":[]}}
+գրիշ~{"structure" : ["գրիշ"], "tags" : {"NAM" : []}}
+գևօ~{"structure" : ["գևօ"], "tags" : {"NAM" : []}}
+դաժե~{"structure" : ["դաժե"], "tags" : {"MOD.INST" : []}}
+դավօ~{"structure" : ["դավօ"], "tags" : {"NAM" : []}}
+դբրոս~{"structure" : ["դբրոս"], "tags" : {"NOUN" : []}}
+դերմատոզ~{"structure" : ["դերմատոզ"], "tags":{"NOUN":[]}}
+դերօ~{"structure" : ["դերօ"], "tags" : {"NAM" : []}}
+դեֆեկտ~{"structure" : ["դեֆեկտ"], "tags":{"NOUN":[]}}
+դիետա~{"structure" : ["դիետա"], "tags":{"NOUN":[]}}
+դիսֆագիա~{"structure" : ["դիսֆագիա"], "tags":{"NOUN":[]}}
+դիսֆունկցիա~{"structure" : ["դիսֆունկցիա"], "tags":{"NOUN":[]}}
+դյուժին~{"structure" : ["դյուժին"], "tags" : {"NOUN" : []}}
+դոզա~{"structure" : ["դոզա"], "tags":{"NOUN":[]}}
+դուոդենիտ~{"structure" : ["դուոդենիտ"], "tags":{"NOUN":[]}}
+դուս~{"structure" : ["դուս"], "tags" : {"NOUN" : []}}
+դվօ~{"structure" : ["դվօ"], "tags" : {"NAM" : []}}
+երջօ~{"structure" : ["երջօ"], "tags" : {"NAM" : []}}
+երօ~{"structure" : ["երօ"], "tags" : {"NAM" : []}}
+զոնդ~{"structure" : ["զոնդ"], "tags":{"NOUN":[]}}
+էկվիվալենտ~{"structure" : ["էկվիվալենտ"], "tags" : {"NOML" : []}}
+էյֆորիա~{"structure" : ["էյֆորիա"], "tags":{"NOUN":[]}}
+էնդոկրանիում~{"structure" : ["էնդոկրանիում"], "tags":{"NOUN":[]}}
+էսինչ~{"structure" : ["էսինչ"], "tags" : {"PRON.REL" : []}}
+էրազ~{"structure" : ["էրազ"], "tags" : {"STM.DUAL" : [], "NOUN" : []}}
+էրեխ~{"structure" : ["էրեխ"], "tags" : {"STM.NOML" : []}}
+էրեկ~{"structure" : ["էրեկ"], "tags" : {"NOML" : []}}
+էրկաթ~{"structure" : ["էրկաթ"], "tags" : {"NOUN" : []}}
+էրկու~{"structure" : ["էրկու"], "tags" : {"NOML" : []}}
+էրնեկ~{"structure" : ["էրնեկ"], "tags" : {"INTJ" : []}}
+էրնջակ~{"structure" : ["էրնջակ"], "tags" : {"NOUN" : []}}
+էրօ~{"structure" : ["էրօ"], "tags" : {"NAM" : []}}
+էփ~{"structure" : ["էփ"], "tags" : {"STM.DUAL" : []}}
+էքսկրեմենտ~{"structure" : ["էքսկրեմենտ"], "tags" : {"NOUN" : []}}
+էքսպերիմենտ~{"structure" : ["էքսպերիմենտ"], "tags" : {"NOUN" : []}}
+ընգ~{"structure" : ["ընգ"], "tags" : {"STM.PRFV" : []}}
+ընգեր~{"structure" : ["ընգեր"], "tags" : {"NOUN" : []}}
+ընենց~{"structure" : ["ընենց"], "tags" : {"PRON" : []}}
+ըստէ~{"structure" : ["ըստէ"], "tags" : {"PRON" : []}}
+ըտենց~{"structure" : ["ըտենց"], "tags" : {"PRON" : []}}
+թանգօ~{"structure" : ["թանգօ"], "tags" : {"NAM" : []}}
+թումօ~{"structure" : ["թումօ"], "tags" : {"NAM" : []}}
+իմպոտենտ~{"structure" : ["իմպոտենտ"], "tags":{"NOUN":[]}}
+ինտելիգենտ~{"structure" : ["ինտելիգենտ"], "tags" : {"NOML" : []}}
+ինտոնացիա~{"structure" : ["ինտոնացիա"], "tags" : {"NOUN" : []}}
+ինֆինիտիվ~{"structure" : ["ինֆինիտիվ"], "tags" : {"NOUN" : []}}
+իսան~{"structure" : ["իսան"], "tags" : {"NOUN" : []}}
+լամփ~{"structure" : ["լամփ"], "tags" : {"NOUN" : []}}
+լանցետ~{"structure" : ["լանցետ"], "tags" : {"NOUN" : []}}
+լեթարգիա~{"structure" : ["լեթարգիա"], "tags":{"NOUN":[]}}
+լյութո~{"structure" : ["լյութո"], "tags" : {"GIV" : []}}
+լոթո~{"structure" : ["լոթո"], "tags" : {"NOML" : []}}
+լոլօ~{"structure" : ["լոլօ"], "tags" : {"NAM" : []}}
+լորիս~{"structure" : ["լորիս"], "tags" : {"NAM" : []}}
+լուդօ~{"structure" : ["լուդօ"], "tags" : {"NAM" : []}}
+լութո~{"structure" : ["լութո"], "tags" : {"NAM" : []}}
+լուսօ~{"structure" : ["լուսօ"], "tags" : {"NAM" : []}}
+խաչօ~{"structure" : ["խաչօ"], "tags" : {"NAM" : []}}
+խառոշի~{"structure" : ["խառոշի"], "tags" : {"NOML" : []}}
+խի~{"structure" : ["խի"], "tags" : {"PRON.INTR" : []}}
+կալբաս~{"structure" : ["կալբաս"], "tags" : {"NOUN" : []}}
+կապսուլա~{"structure" : ["կապսուլա"], "tags":{"NOUN":[]}}
+կապրիզ~{"structure" : ["կապրիզ"], "tags" : {"NOUN" : []}}
+կատակլիզմ~{"structure" : ["կատակլիզմ"], "tags" : {"NOUN" : []}}
+կարտոշկ~{"structure" : ["կարտոշկ"], "tags" : {"STM.NOUN" : []}}
+կարօ~{"structure" : ["կարօ"], "tags" : {"NAM" : []}}
+կաֆե~{"structure" : ["կաֆե"], "tags" : {"NOUN" : []}}
+կզ~{"structure" : ["կզ"], "tags" : {"STM.DUAL" : []}}
+կլուչ~{"structure" : ["կլուչ"], "tags" : {"NOUN" : []}}
+կյաժ~{"structure" : ["կյաժ"], "tags" : {"NOML" : []}}
+կոգնիտիվ~{"structure" : ["կոգնիտիվ"], "tags" : {"ADJ" : []}}
+կոդր~{"structure" : ["կոդր"], "tags" : {"STM.DUAL" : []}}
+կոլապս~{"structure" : ["կոլապս"], "tags":{"NOUN":[]}}
+կոլոտ~{"structure" : ["կոլոտ"], "tags" : {"NOML" : []}}
+կոկո~{"structure" : ["կոկո"], "tags" : {"NAM" : []}}
+կոմպ~{"structure" : ["կոմպ"], "tags" : {"NOUN" : []}}
+կոմպակտ~{"structure" : ["կոմպակտ"], "tags" : {"ADJ" : []}}
+կոմպիլյացիա~{"structure" : ["կոմպիլյացիա"], "tags" : {"NOUN" : []}}
+կոմպյուտր~{"structure" : ["կոմպյուտր"], "tags" : {"NOUN" : []}}
+կոնֆլիկտ~{"structure" : ["կոնֆլիկտ"], "tags" : {"NOUN" : []}}
+կուկլա~{"structure" : ["կուկլա"], "tags" : {"NOUN" : []}}
+կուրտկ~{"structure" : ["կուրտկ"], "tags" : {"STM.NOUN" : []}}
+կոֆե~{"structure" : ["կոֆե"], "tags" : {"NOUN" : []}}
+կրակասայլ~{"structure" : ["կրակասայլ"], "tags" : {"NOUN" : []}}
+կրկնաբայ~{"structure" : ["կրկնաբայ"], "tags" : {"NOUN" : []}}
+հազօ~{"structure" : ["հազօ"], "tags" : {"NAM" : []}}
+համբօ~{"structure" : ["համբօ"], "tags" : {"NAM" : []}}
+համօ~{"structure" : ["համօ"], "tags" : {"NAM" : []}}
+հայաթ~{"structure" : ["հայաթ"], "tags" : {"NOUN" : []}}
+հայկօ~{"structure" : ["հայկօ"], "tags" : {"NAM" : []}}
+հասօ~{"structure" : ["հասօ"], "tags" : {"NAM" : []}}
+հարիֆ~{"structure" : ["հարիֆ"], "tags" : {"NOML" : []}}
+հարուր~{"structure" : ["հարուր"], "tags" : {"NUM" : []}}
+հել~{"structure" : ["հել"], "tags" : {"STM.PRFV" : []}}
+հենդօ~{"structure" : ["հենդօ"], "tags" : {"NAM" : []}}
+հլա~{"structure" : ["հլա"], "tags" : {"MOD" : []}}
+հմի~{"structure" : ["հմի"], "tags" : {"ADV" : []}}
+հոսօ~{"structure" : ["հոսօ"], "tags" : {"NAM" : []}}
+հովօ~{"structure" : ["հովօ"], "tags" : {"NAM" : []}}
+հունօ~{"structure" : ["հունօ"], "tags" : {"NAM" : []}}
+հուսօ~{"structure" : ["հուսօ"], "tags" : {"NAM" : []}}
+հրանդօ~{"structure" : ["հրանդօ"], "tags" : {"NAM" : []}}
+հրանտօ~{"structure" : ["հրանտօ"], "tags" : {"NAM" : []}}
+ձեռառնոց~{"structure" : ["ձեռառնոց"], "tags" : {"NOUN" : []}}
+ճստո~{"structure" : ["ճստո"], "tags" : {"ADJ" : []}}
+մամբո~{"structure" : ["մամբո"], "tags" : {"GIV" : []}}
+մառլյա~{"structure" : ["մառլյա"], "tags":{"NOUN":[]}}
+մարգօ~{"structure" : ["մարգօ"], "tags" : {"NAM" : []}}
+մարտօ~{"structure" : ["մարտօ"], "tags" : {"NAM" : []}}
+մարօ~{"structure" : ["մարօ"], "tags" : {"NAM" : []}}
+մեշկ~{"structure" : ["մեշկ"], "tags" : {"NOUN" : []}}
+մեշոկ~{"structure" : ["մեշոկ"], "tags" : {"NOUN" : []}}
+մերուժ~{"structure" : ["մերուժ"], "tags" : {"NAM" : []}}
+մժեղ~{"structure" : ["մժեղ"], "tags" : {"NOUN" : []}}
+մժղուկ~{"structure" : ["մժղուկ"], "tags" : {"NOUN" : []}}
+միշօ~{"structure" : ["միշօ"], "tags" : {"NAM" : []}}
+միոկարդ~{"structure" : ["միոկարդ"], "tags":{"NOUN":[]}}
+միրօ~{"structure" : ["միրօ"], "tags" : {"NAM" : []}}
+մլյարդ~{"structure" : ["մլյարդ"], "tags" : {"NUM" : []}}
+մկօ~{"structure" : ["մկօ"], "tags" : {"NAM" : []}}
+մշօ~{"structure" : ["մշօ"], "tags" : {"NAM" : []}}
+մոսօ~{"structure" : ["մոսօ"], "tags" : {"NAM" : []}}
+մուլտ~{"structure" : ["մուլտ"], "tags" : {"NOUN" : []}}
+մուռ~{"structure" : ["մուռ"], "tags" : {"NOUN" : []}}
+մուքօ~{"structure" : ["մուքօ"], "tags" : {"NAM" : []}}
+մրդօ~{"structure" : ["մրդօ"], "tags" : {"NAM" : []}}
+նազօ~{"structure" : ["նազօ"], "tags" : {"NAM" : []}}
+նասոս~{"structure" : ["նասոս"], "tags" : {"NOUN" : []}}
+նեմեց~{"structure" : ["նեմեց"], "tags" : {"NOUN" : []}}
+նեսօ~{"structure" : ["նեսօ"], "tags" : {"NAM" : []}}
+ներսօ~{"structure" : ["ներսօ"], "tags" : {"NAM" : []}}
+նոնօ~{"structure" : ["նոնօ"], "tags" : {"NAM" : []}}
+նոոսֆերա~{"structure" : ["նոոսֆերա"], "tags" : {"GIV" : []}}
+նորօ~{"structure" : ["նորօ"], "tags" : {"NAM" : []}}
+շաբլոն~{"structure" : ["շաբլոն"], "tags" : {"NOUN" : []}}
+շավօ~{"structure" : ["շավօ"], "tags" : {"NAM" : []}}
+շողօ~{"structure" : ["շողօ"], "tags" : {"NAM" : []}}
+շուշուտ~{"structure" : ["շուշուտ"], "tags" : {"ADV" : []}}
+շուշօ~{"structure" : ["շուշօ"], "tags" : {"NAM" : []}}
+շուռուպ~{"structure" : ["շուռուպ"], "tags" : {"NOUN" : []}}
+շուստրի~{"structure" : ["շուստրի"], "tags" : {"ADJ" : []}}
+շտեպցել~{"structure" : ["շտեպցել"], "tags" : {"NOUN" : []}}
+ոնցոր~{"structure" : ["ոնցոր"], "tags" : {"ADV" : []}}
+ոշմի~{"structure" : ["ոշմի"], "tags" : {"PRON" : []}}
+որտեվ~{"structure" : ["որտեվ"], "tags" : {"NOML" : []}}
+ուստ~{"structure" : ["ուստ"], "tags" : {"STM.NOUN" : []}}
+ուրոլոգ~{"structure" : ["ուրոլոգ"], "tags":{"NOUN":[]}}
+ուրոլոգիա~{"structure" : ["ուրոլոգիա"], "tags":{"NOUN":[]}}
+չագուջ~{"structure" : ["չագուջ"], "tags" : {"NOUN" : []}}
+չիշիկ~{"structure" : ["չիշիկ"], "tags" : {"NOUN" : []}}
+չխըրթմա~{"structure" : ["չխըրթմա"], "tags" : {"NOUN" : []}}
+չոթկ~{"structure" : ["չոթկ"], "tags" : {"NOUN" : []}}
+պախկվ~{"structure" : ["պախկվ"], "tags" : {"STM.DUAL" : []}}
+պակա~{"structure" : ["պակա"], "tags" : {"CONJ" : []}}
+պառադ~{"structure" : ["պառադ"], "tags" : {"NOUN" : []}}
+պաստա~{"structure" : ["պաստա"], "tags":{"NOUN":[]}}
+պարտիցիպ~{"structure" : ["պարտիցիպ"], "tags" : {"NOUN" : []}}
+պաքօ~{"structure" : ["պաքօ"], "tags" : {"NAM" : []}}
+պետօ~{"structure" : ["պետօ"], "tags" : {"NAM" : []}}
+պերֆորացիա~{"structure" : ["պերֆորացիա"], "tags":{"NOUN":[]}}
+պիպետկա~{"structure" : ["պիպետկա"], "tags":{"NOUN":[]}}
+պիստալէտ~{"structure" : ["պիստալէտ"], "tags" : {"NOUN" : []}}
+պտի~{"structure" : ["պտի"], "tags" : {"PRT.OBL" : []}}
+պրիմիտիվ~{"structure" : ["պրիմիտիվ"], "tags" : {"NOML" : []}}
+ջամբո~{"structure" : ["ջամբո"], "tags" : {"NOUN" : []}}
+ռաբիզ~{"structure" : ["ռաբիզ"], "tags" : {"NOUN" : []}}
+ռազբիրատ~{"structure" : ["ռազբիրատ"], "tags" : {"NOUN" : []}}
+ռասկլադ~{"structure" : ["ռասկլադ"], "tags" : {"NOUN" : []}}
+ռեվոլյուցիա~{"structure" : ["ռեվոլյուցիա"], "tags" : {"NOUN" : []}}
+ռեցեպտ~{"structure" : ["ռեցեպտ"], "tags":{"NOUN":[]}}
+ռուբօ~{"structure" : ["ռուբօ"], "tags" : {"NAM" : []}}
+ռևոլյուցիա~{"structure" : ["ռևոլյուցիա"], "tags" : {"NOUN" : []}}
+սաթօ~{"structure" : ["սաթօ"], "tags" : {"NAM" : []}}
+սամալյօտ~{"structure" : ["սամալյօտ"], "tags" : {"NOUN" : []}}
+սամավար~{"structure" : ["սամավար"], "tags" : {"NOUN" : []}}
+սամօ~{"structure" : ["սամօ"], "tags" : {"NAM" : []}}
+սարօ~{"structure" : ["սարօ"], "tags" : {"NAM" : []}}
+սեբօ~{"structure" : ["սեբօ"], "tags" : {"NAM" : []}}
+սերգօ~{"structure" : ["սերգօ"], "tags" : {"NAM" : []}}
+սիրոպ~{"structure" : ["սիրոպ"], "tags":{"NOUN":[]}}
+սիրօ~{"structure" : ["սիրօ"], "tags" : {"NAM" : []}}
+սոսօ~{"structure" : ["սոսօ"], "tags" : {"NAM" : []}}
+սումկ~{"structure" : ["սումկ"], "tags" : {"STM.NOUN" : []}}
+սուպ~{"structure" : ["սուպ"], "tags" : {"NOUN" : []}}
+սուսօ~{"structure" : ["սուսօ"], "tags" : {"NAM" : []}}
+սպորտսմեն~{"structure" : ["սպորտսմեն"], "tags" : {"NOUN" : []}}
+ստեղ~{"structure" : ["ստեղ"], "tags" : {"PRON" : []}}
+վալյուտա~{"structure" : ["վալյուտա"], "tags" : {"NOUN" : []}}
+վակցինացիա~{"structure" : ["վակցինացիա"], "tags":{"NOUN":[]}}
+վաղօ~{"structure" : ["վաղօ"], "tags" : {"NAM" : []}}
+վապշե~{"structure" : ["վապշե"], "tags" : {"ADV" : []}}
+վարթօ~{"structure" : ["վարթօ"], "tags" : {"NAM" : []}}
+վարսօ~{"structure" : ["վարսօ"], "tags" : {"NAM" : []}}
+վափշե~{"structure" : ["վափշե"], "tags" : {"NAM" : []}}
+վափշէ~{"structure" : ["վափշէ"], "tags" : {"ADV" : []}}
+վերգօ~{"structure" : ["վերգօ"], "tags" : {"NAM" : []}}
+տաբլետկա~{"structure" : ["տաբլետկա"], "tags":{"NOUN":[]}}
+տաթօ~{"structure" : ["տաթօ"], "tags" : {"NAM" : []}}
+տելեվիզր~{"structure" : ["տելեվիզր"], "tags" : {"NOUN" : []}}
+տելևիզր~{"structure" : ["տելևիզր"], "tags" : {"NOUN" : []}}
+տիկօ~{"structure" : ["տիկօ"], "tags" : {"NAM" : []}}
+տյուբիկ~{"structure" : ["տյուբիկ"], "tags":{"NOUN":[]}}
+տրադիցիա~{"structure" : ["տրադիցիա"], "tags" : {"NOUN" : []}}
+տրամվա~{"structure" : ["տրամվա"], "tags" : {"NOUN" : []}}
+տրոլեյբուս~{"structure" : ["տրոլեյբուս"], "tags" : {"NOUN" : []}}
+փափախ~{"structure" : ["փափախ"], "tags" : {"NOUN" : []}}
+փեջ~{"structure" : ["փեջ"], "tags" : {"NOUN" : []}}
+փողոս~{"structure" : ["փողոս"], "tags" : {"NOUN" : []}}
+քաջօ~{"structure" : ["քաջօ"], "tags" : {"NAM" : []}}
+քաք~{"structure" : ["քաք"], "tags" : {"STM.DUAL" : [], "NOUN" : []}}
+քիսօ~{"structure" : ["քիսօ"], "tags" : {"NAM" : []}}
+քյոռ~{"structure" : ["քյոռ"], "tags" : {"NOML" : []}}
+քց~{"structure" : ["քց"], "tags" : {"STM.DUAL" : []}}
+ֆայմ~{"structure" : ["ֆայմ"], "tags" : {"NOUN" : []}}
+ֆյուրեր~{"structure" : ["ֆյուրեր"], "tags" : {"NOUN" : []}}
+ֆսյոժե~{"structure" : ["ֆսյոժե"], "tags" : {"MOD.INTS" : []}}
